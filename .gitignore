@@ -1,0 +1,37 @@
+# Logs
+*.log
+npm-debug.log*
+backend.log
+frontend.log
+
+# Dependency directories
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# PIDs
+*.pid
+.backend.pid
+.frontend.pid
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+.vite-cache/
